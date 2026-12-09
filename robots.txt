@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asel.center.kz/sitemap.xml
