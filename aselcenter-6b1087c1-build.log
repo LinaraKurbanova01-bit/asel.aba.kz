@@ -1,0 +1,45 @@
+build-image version: cdb71eab71173d28b26d5f9d68e802b5745d1a21 (noble-new-builds)
+buildbot version: 26551430fb860c49eeb40202d5618d1cb3d5b543
+Fetching cached dependencies
+Failed to fetch cache, continuing with build
+Fetching build zip file
+Starting to prepare the repo for build
+Custom publish path detected. Proceeding with the specified path: 'public'
+Installing dependencies
+mise by @jdx – installing 1 tool
+mise ⇢ python@3.14.3  664ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 666ms
+mise ~/.config/mise/config.toml tools: python@3.14.3
+mise by @jdx – installing 1 tool
+mise ⇢ ruby@3.4.13  78ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 80ms
+mise ~/.config/mise/config.toml tools: ruby@3.4.13
+mise by @jdx – installing 1 tool
+mise ⇢ go@1.26.2  62ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 64ms
+mise ~/.config/mise/config.toml tools: go@1.26.2
+Downloading and installing node v24.23.0...
+Downloading https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.xz...
+Computing checksum with sha256sum
+Checksums matched!
+Now using node v24.23.0 (npm v11.21.3)
+Enabling Node.js Corepack
+Successfully installed dependencies
+Detected 0 framework(s)
+Starting post processing
+Skipping form detection
+Post processing - header rules
+Post processing - redirect rules
+Post processing done
+Section completed: postprocessing
+No build steps found, continuing to publishing
+Starting to deploy site from 'public'
+Calculating files to upload
+0 new file(s) to upload
+0 new function(s) to upload
+Section completed: deploying
+Section completed: building
+Uploading cache of size 1017.6KB
+Section completed: cleanup
+Finished processing build request in 6.85s
+Site is live ✨
